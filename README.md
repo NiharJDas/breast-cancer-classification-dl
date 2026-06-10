@@ -5,6 +5,15 @@ This project applies deep learning techniques for breast cancer image classifica
 ## Dataset
 MIAS Mammography Dataset
 
+Dataset is not included due to size and distribution considerations.
+
+Download link:
+https://www.repository.cam.ac.uk/handle/1810/250394
+
+After downloading, extract the dataset into:
+
+all-mias/
+
 ## Models
 - Custom CNN
 - ResNet50 Transfer Learning
